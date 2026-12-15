@@ -15,17 +15,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=33">
-<script src="js/reveal.js?v=33"></script>
+<link rel="stylesheet" href="css/site.css?v=39">
+<script src="js/reveal.js?v=39"></script>
 </head>
 <body class="page-home">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="rail" aria-label="Main">
-  <a class="rail__logo" href="index.html" aria-label="Yarl Eat House, home"><img src="img/logo-mark.jpg" width="130" height="92" alt=""></a>
-  <a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
-  <a href="menu.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7a3 3 0 0 0 6 0V2M6 2v20M21 15V2a5 5 0 0 0-5 5v6a2 2 0 0 0 2 2zm0 0v7"/></svg><span>Menu</span></a>
-  <a href="visit.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Find us</span></a>
-  <a class="rail__insta" href="https://www.instagram.com/yarleathouse/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg><span>Instagram</span></a>
+  <a class="rail__brand" href="index.html"  aria-current="page"><span class="rail__short">Yarl</span><span class="rail__full">Yarl Eat House</span></a>
+  <div class="rail__links">
+    <a href="menu.html">Menu</a>
+    <a href="visit.html">Find us</a>
+    <a class="rail__insta" href="https://www.instagram.com/yarleathouse/" target="_blank" rel="noopener">Instagram</a>
+  </div>
   <button class="rail__order" type="button" data-ticket-open aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span data-ticket-label>Order</span></button>
 </nav>
 <main id="main">
@@ -39,7 +40,7 @@
     <p class="hero__line" data-hero-line aria-live="polite">Roti chopped on the hot plate with chicken, carrot and green chilli.</p>
     <a class="btn btn--ink" data-hero-go href="menu.html#dish-kottu">Order this <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
   </div>
-  <div class="hero__picks" role="group" aria-label="Choose a dish"><button type="button" data-pick="kottu" data-word="Kottu" data-ta="கோழிக் கொத்து" data-line="Roti chopped on the hot plate with chicken, carrot and green chilli." data-tone="amber" aria-pressed="true" aria-label="Show Chicken kottu"><img src="img/plate-kottu.webp" width="900" height="900" alt=""></button><button type="button" data-pick="crab-curry" data-word="Crab" data-ta="நண்டுக் கறி" data-line="Whole crab in a red Jaffna gravy. Use your hands." data-tone="red" aria-pressed="false" aria-label="Show Crab curry"><img src="img/plate-crab-curry.webp" width="900" height="900" alt=""></button><button type="button" data-pick="egg-roti" data-word="Egg roti" data-ta="முட்டை ரொட்டி" data-line="Egg and onion fried onto the roti, with carrot and raw onion." data-tone="cream" aria-pressed="false" aria-label="Show Egg roti"><img src="img/plate-egg-roti.webp" width="900" height="900" alt=""></button><button type="button" data-pick="fried-fish" data-word="Fish" data-ta="பொரித்த மீன்" data-line="A whole fish, scored, spiced and fried." data-tone="amber" aria-pressed="false" aria-label="Show Fried fish"><img src="img/plate-fried-fish.webp" width="900" height="900" alt=""></button><button type="button" data-pick="paratha" data-word="Paratha" data-ta="பரோட்டா" data-line="Flaky, layered and best torn by hand. One piece." data-tone="red" aria-pressed="false" aria-label="Show Paratha"><img src="img/plate-paratha.webp" width="900" height="900" alt=""></button></div>
+  <div class="hero__picks" role="group" aria-label="Choose a dish"><button type="button" data-pick="kottu" data-word="Kottu" data-ta="கோழிக் கொத்து" data-line="Roti chopped on the hot plate with chicken, carrot and green chilli." data-tone="amber" aria-pressed="true" aria-label="Show Chicken kottu"><img src="img/plate-kottu.webp" width="900" height="900" alt=""></button><button type="button" data-pick="crab-curry" data-word="Crab" data-ta="நண்டுக் கறி" data-line="Whole crab in a red Jaffna gravy. Use your hands." data-tone="leaf" aria-pressed="false" aria-label="Show Crab curry"><img src="img/plate-crab-curry.webp" width="900" height="900" alt=""></button><button type="button" data-pick="egg-roti" data-word="Egg roti" data-ta="முட்டை ரொட்டி" data-line="Egg and onion fried onto the roti, with carrot and raw onion." data-tone="lime" aria-pressed="false" aria-label="Show Egg roti"><img src="img/plate-egg-roti.webp" width="900" height="900" alt=""></button><button type="button" data-pick="fried-fish" data-word="Fish" data-ta="பொரித்த மீன்" data-line="A whole fish, scored, spiced and fried." data-tone="cream" aria-pressed="false" aria-label="Show Fried fish"><img src="img/plate-fried-fish.webp" width="900" height="900" alt=""></button><button type="button" data-pick="paratha" data-word="Paratha" data-ta="பரோட்டா" data-line="Flaky, layered and best torn by hand. One piece." data-tone="amber" aria-pressed="false" aria-label="Show Paratha"><img src="img/plate-paratha.webp" width="900" height="900" alt=""></button></div>
 </section>
 
 <section class="leaf" data-leaf aria-labelledby="leaf-title">
@@ -90,7 +91,10 @@
     </ul>
   </div>
   <div class="text__msg">
-    <p data-live-message>Hi Yarl Eat House, I'd like to order:</p>
+    <div class="chat__head"><img src="img/logo-mark.jpg" width="130" height="92" alt=""><p><strong>Yarl Eat House</strong><span>074 147 4451 on WhatsApp</span></p></div>
+    <div class="chat__body">
+      <p data-live-message>Hi Yarl Eat House, I'd like to order:</p>
+    </div>
     <button class="btn btn--red" type="button" data-ticket-open><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Check and send</button>
   </div>
 </section>
@@ -106,7 +110,7 @@
   <div class="foot__call">
     <p class="foot__ask">Hungry? Send your order on WhatsApp or call the shop.</p>
     <div class="foot__actions">
-      <a class="btn btn--ink" href="https://wa.me/94741474451" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp</a>
+      <a class="btn btn--forest" href="https://wa.me/94741474451" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp</a>
       <a class="btn btn--maroon-line" href="tel:+94741474451"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>074 147 4451</a>
     </div>
   </div>
@@ -145,6 +149,6 @@
 </div>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/site.js?v=33" defer></script>
+<script src="js/site.js?v=39" defer></script>
 </body>
 </html>

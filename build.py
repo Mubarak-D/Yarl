@@ -9,7 +9,7 @@ TEL = "tel:+94741474451"
 WA = "https://wa.me/94741474451"
 INSTAGRAM = "https://www.instagram.com/yarleathouse/"
 MAPS = "https://www.google.com/maps/search/?api=1&query=Yarl+Eat+House+46%2F1+Wellawatta+Station+Rd+Colombo"
-V = "33"
+V = "39"
 
 # id: name, Tamil, line, price. Prices are samples until the owner supplies the menu.
 DISHES = {
@@ -36,10 +36,10 @@ GROUPS = [
 # dish, the big word in the hero, colour tone
 HERO = [
     ("kottu", "Kottu", "amber"),
-    ("crab-curry", "Crab", "red"),
-    ("egg-roti", "Egg roti", "cream"),
-    ("fried-fish", "Fish", "amber"),
-    ("paratha", "Paratha", "red"),
+    ("crab-curry", "Crab", "leaf"),
+    ("egg-roti", "Egg roti", "lime"),
+    ("fried-fish", "Fish", "cream"),
+    ("paratha", "Paratha", "amber"),
 ]
 
 # Lucide paths (ISC)
@@ -85,9 +85,9 @@ def dish_attrs(dish):
 
 
 def shell(page, title, desc, main):
-    def tab(href, key, label, ico):
+    def tab(href, key, label):
         here = ' aria-current="page"' if page == key else ""
-        return f'<a href="{href}"{here}>{icon(ico)}<span>{label}</span></a>'
+        return f'<a href="{href}"{here}>{label}</a>'
 
     html = f"""<!doctype html>
 <html lang="en">
@@ -112,11 +112,12 @@ def shell(page, title, desc, main):
 <body class="page-{page}">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="rail" aria-label="Main">
-  <a class="rail__logo" href="index.html" aria-label="Yarl Eat House, home"><img src="img/logo-mark.jpg" width="130" height="92" alt=""></a>
-  {tab("index.html", "home", "Home", "home")}
-  {tab("menu.html", "menu", "Menu", "menu")}
-  {tab("visit.html", "visit", "Find us", "pin")}
-  <a class="rail__insta" href="{INSTAGRAM}" target="_blank" rel="noopener">{icon("instagram")}<span>Instagram</span></a>
+  <a class="rail__brand" href="index.html" {' aria-current="page"' if page == "home" else ""}><span class="rail__short">Yarl</span><span class="rail__full">Yarl Eat House</span></a>
+  <div class="rail__links">
+    {tab("menu.html", "menu", "Menu")}
+    {tab("visit.html", "visit", "Find us")}
+    <a class="rail__insta" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
+  </div>
   <button class="rail__order" type="button" data-ticket-open aria-haspopup="dialog">{icon("bag")}<span data-ticket-label>Order</span></button>
 </nav>
 <main id="main">
@@ -126,7 +127,7 @@ def shell(page, title, desc, main):
   <div class="foot__call">
     <p class="foot__ask">Hungry? Send your order on WhatsApp or call the shop.</p>
     <div class="foot__actions">
-      <a class="btn btn--ink" href="{WA}" target="_blank" rel="noopener">{icon("chat")}WhatsApp</a>
+      <a class="btn btn--forest" href="{WA}" target="_blank" rel="noopener">{icon("chat")}WhatsApp</a>
       <a class="btn btn--maroon-line" href="{TEL}">{icon("phone")}{PHONE}</a>
     </div>
   </div>
@@ -244,7 +245,10 @@ def home():
     </ul>
   </div>
   <div class="text__msg">
-    <p data-live-message>Hi Yarl Eat House, I'd like to order:</p>
+    <div class="chat__head"><img src="img/logo-mark.jpg" width="130" height="92" alt=""><p><strong>Yarl Eat House</strong><span>074 147 4451 on WhatsApp</span></p></div>
+    <div class="chat__body">
+      <p data-live-message>Hi Yarl Eat House, I'd like to order:</p>
+    </div>
     <button class="btn btn--red" type="button" data-ticket-open>{icon("chat")}Check and send</button>
   </div>
 </section>
